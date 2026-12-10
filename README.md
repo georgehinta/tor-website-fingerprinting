@@ -2,13 +2,9 @@
 
 We tested how long a CNN could recognize a website from its Tor traffic after the archived version of the page changed.
 
-## What I built
-
-I worked on the comparison between archived and direct visits and helped write the team paper. The paper credits us together, so my specific implementation work still needs confirmation. (George: confirm)
-
 ## Team credits
 
-Jimmy and Raman worked with me on the project and are credited on the paper. The submission does not say which scripts each of us wrote.
+George, GM, Roman and Jimmy worked on this project together.
 
 ## About this copy
 
@@ -30,7 +26,7 @@ cd tor-website-fingerprinting
 python -m venv .venv
 ```
 
-On Windows, run these commands in PowerShell.
+On Windows, clone into a short path such as `C:\src` to keep TensorFlow's installation paths short. Run these commands in PowerShell.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -99,4 +95,4 @@ The model always chooses from the websites in its training set. We did not measu
 
 ## Notes
 
-Team project for CMPT 479 (AI in Security), SFU, Summer 2026. We used TensorFlow/Keras for the model, pandas for the CSVs, and NumPy, scikit-learn and Matplotlib for evaluation. The paper and its setup PDF are omitted from this copy. A license decision is pending.
+Team project for CMPT 479 (AI in Security), SFU, Summer 2026. We used TensorFlow/Keras for the model, pandas for the CSVs, and NumPy, scikit-learn and Matplotlib for evaluation. The paper and its setup PDF are omitted from this copy. This repository has no license.

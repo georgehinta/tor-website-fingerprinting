@@ -10,6 +10,10 @@ I worked on the comparison between archived and direct visits and helped write t
 
 Jimmy and Raman worked with me on the project and are credited on the paper. The submission does not say which scripts each of us wrote.
 
+## About this copy
+
+The first commit (`63c3030`) is the code exactly as the team submitted it, with personal info removed. The later commits rework that code for this public copy: they move the scripts into functions so they can be imported, fix bugs in output paths, evaluation labels and dataset cleanup, and add `smoke_test.py`. To see the original, browse the repo at the first commit or run `git diff 63c3030 HEAD`.
+
 ## How it works
 
 Each visit becomes a sequence of packet directions. The preprocessor drops the timestamps and maps incoming traffic to `1` and outgoing traffic to `2`. Keras converts these tokens to integers and pads or truncates each sequence to the configured length. A one-dimensional CNN predicts one of the websites in the training set.

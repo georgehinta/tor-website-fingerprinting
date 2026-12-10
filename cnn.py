@@ -141,6 +141,9 @@ def save_accuracy_graphs(RESULTS, SUBSETS, IMG_OUTPUT_DIR, FONT_SIZE, acc_type):
 
 
 def main():
+    # --------------------------------------------------------------------
+    # Get all script command line parameters
+
     parser = argparse.ArgumentParser(
         description="Run the CNN model on the datasets according to the tests defined in the JSON tests file."
     )
@@ -342,7 +345,8 @@ def main():
         # IMPORTANT: TextVectorization will truncate input to max output_sequence_length,
         # and if input is too small, it will pad with zeros.
         # Therefore, it is better if the packet files are not encoded with zeros.
-        # The preprocessor maps incoming cells to 1 and outgoing cells to 2.
+        # Encode the packets in 1 (packet from client to server) and 2 (the other way).
+        # Reworked note: construct-class-directories.py actually maps incoming (Tor to client) to 1 and outgoing to 2.
         # Zero will be reserved for padding during TextVectorization.
 
         # We need to define the TextVectorization during training of a model.

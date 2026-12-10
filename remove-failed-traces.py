@@ -48,6 +48,9 @@ def evaluate_conditions(conditions, file):
 
 
 def main():
+    # --------------------------------------------------------------------
+    # Get all script command line parameters
+
     parser = argparse.ArgumentParser(
         description="Remove any failed downloads, based on conditions defined in JSON."
     )
@@ -146,6 +149,10 @@ def main():
                         if not trace_dir.is_dir():
                             continue
                         n_traces += 1
+                        # All "conditions" were found and we were able to
+                        # check if the conditions were met or not.
+                        # So now we track this trace to find the total number of traces.
+                        # Reworked note: every visit is now counted, including incomplete ones.
                         TRACES_DICT[wd_key]["total"] += 1
                         trace_error = False
                         packets_ok = False

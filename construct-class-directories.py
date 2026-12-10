@@ -1,6 +1,9 @@
 # This script takes the original dataset downloaded by collect-url-tor-packets.py
 # and creates a directory class structure suitable for Tensorflow.
-# cnn.py reads each subset with text_dataset_from_directory.
+# For example, you would pass this class directory to
+# image_dataset_from_directory function from Tensorflow,
+# to create the dataset necessary for sk-learn "train_test_split" function.
+# Reworked note: cnn.py reads each subset with text_dataset_from_directory.
 
 # Note: we need to split the data into classes for each date.
 # This is because we will be training on one specific date (the first date).
@@ -21,6 +24,9 @@ import pandas as pd
 import argparse
 
 
+# The packet direction was initially encoded as -1 (client to Tor)
+# and 1 (Tor to client), but now we need to change the encoding to 1 and 2,
+# so it is compatible with tensorflow TextVectorization.
 def map_direction(x):
     if x == -1:
         return 1
@@ -29,6 +35,9 @@ def map_direction(x):
 
 
 def main():
+    # --------------------------------------------------------------------
+    # Get all script command line parameters
+
     parser = argparse.ArgumentParser(
         description="""From a full dataset (which contains the screenshot and packet CSV files), \
     process the packet CSVs and construct the 'class' datasets, \
@@ -59,8 +68,7 @@ def main():
     # --------------------------------------------------------------------
     # Main code
 
-    # The collector stored -1 for incoming cells and 1 for outgoing cells, but now we need to change the encoding to 1 and 2,
-    # so it is compatible with tensorflow TextVectorization.
+    # Reworked note: the collector's -1/1 directions are mapped to 1/2 by map_direction above.
     print("Working on data from:", DATA_DIR)
     print("\nSaving data to: {}\n".format(CLASS_DIR))
 
@@ -81,6 +89,15 @@ def main():
     # then we cannot build a preprocessed dataset for the model
     # (due to missing or inconsistent data).
 
+    # During the first loop (the first website), we see which subsets are available.
+    # And for the rest of the loop (the rest of the websites), we make sure
+    # that they all have these subsets (so that the dataset is consistent).
+    # If we find any missing (or extra) subsets, then it is an error.
+    # First iteration (first website) we record the available subsets.
+    # For any other iteration (websites), we make sure that
+    # there are no inconsistent subsets with respect
+    # to the first iteration (website).
+    # Reworked note: done with sets below; extra subsets are now caught too.
     website_dirs = sorted(path for path in DATA_DIR.iterdir() if path.is_dir())
     if not website_dirs:
         raise SystemExit(f"No website directories found in {DATA_DIR}")

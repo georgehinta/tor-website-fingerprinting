@@ -12,7 +12,7 @@ Jimmy and Raman worked with me on the project and are credited on the paper. The
 
 ## About this copy
 
-The first commit (`63c3030`) is the code exactly as the team submitted it, with personal info removed. The later commits rework that code for this public copy: they move the scripts into functions so they can be imported, fix bugs in output paths, evaluation labels and dataset cleanup, and add `smoke_test.py`. To see the original, browse the repo at the first commit or run `git diff 63c3030 HEAD`.
+The first commit (`63c3030`) is the code exactly as the team submitted it, with personal info removed. The later commits rework that code for this public copy: they move the scripts into functions so they can be imported, fix bugs in output paths, evaluation labels and trace filtering, and add `smoke_test.py`. The team's own code comments are all kept. Where the reworked code no longer matches one of them, a line starting with `Reworked note:` sits under it. `merge-datasets.py` is unchanged from the submission. To see the original, browse the repo at the first commit or run `git diff 63c3030 HEAD`.
 
 ## How it works
 

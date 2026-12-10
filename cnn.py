@@ -202,6 +202,8 @@ def main():
         exit("Error: could not find JSON file {}".format(tests_path))
 
     IMG_OUTPUT_DIR = Path(getattr(args, "output")).resolve()
+    # Remove any previous output
+    # Reworked note: plots overwrite matching files; other files in this folder are preserved.
     IMG_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     EPOCHS = getattr(args, "epochs")

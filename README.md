@@ -4,7 +4,7 @@ We tested how long a CNN could recognize a website from its Tor traffic after th
 
 ## Team credits
 
-George, GM, Roman and Jimmy worked on this project together.
+George, G N, Raman and Jimmy worked on this project together.
 
 ## About this copy
 

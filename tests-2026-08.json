@@ -1,0 +1,12 @@
+[
+    {
+        "test_name": "Dataset 2026 from Archive: train and test the model",
+        "subset": "2026-08-04-archive",
+        "train": true
+    },
+    {
+        "test_name": "Dataset 2026 direct download: only test the model",
+        "subset": "2026-08-04-direct-download",
+        "train": false
+    }
+]

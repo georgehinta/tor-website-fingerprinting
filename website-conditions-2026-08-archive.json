@@ -1,0 +1,66 @@
+[
+    {
+        "website": "apple.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 300000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 300000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 125000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 37500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 500000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 120000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2026-08-04-archive",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    }
+]

@@ -1,0 +1,77 @@
+[
+    {
+        "test_name": "Dataset 2024: train and test the model",
+        "subset": "2024-01-01",
+        "train": true
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-01-03",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-01-05",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-01-07",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-01-14",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-01-21",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-01-28",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-03-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-04-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-05-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-06-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-08-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-10-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2024-12-01",
+        "train": false
+    },
+    {
+        "test_name": "Dataset 2024: only test the model",
+        "subset": "2025-01-01",
+        "train": false
+    }
+]

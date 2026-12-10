@@ -1,0 +1,1933 @@
+[
+    {
+        "website": "apple.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+         "website": "apple.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "apple.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 200000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bbc.co.uk",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 75000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 200000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "bilibili.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 60000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "brave.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {     "website": "brave.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 25000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 25000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "brave.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+    {
+        "website": "ebay.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 200000,
+        "screenshot_size_max": 0
+    },
+    {   "website": "ebay.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "ebay.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "github.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {   "website": "github.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "github.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "google.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {    "website": "google.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 11000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 11000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 18000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 12000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 20000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 31500,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "google.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "microsoft.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {     "website": "microsoft.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "microsoft.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 5000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "netflix.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 200000,
+        "screenshot_size_max": 0
+    },
+    {   "website": "netflix.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "netflix.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 8000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+    {
+        "website": "reddit.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 85000,
+        "screenshot_size_max": 0
+    },
+    {    "website": "reddit.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "reddit.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 125000,
+        "screenshot_size_max": 0
+    },
+    {    "website": "stackoverflow.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "stackoverflow.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+    {
+        "website": "telegram.org",
+        "subset": "2024-01-01",
+        "packets_size_min": 1000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {    "website": "telegram.org",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "telegram.org",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "temu.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 3000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {    "website": "temu.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "temu.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 150000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-01-01",
+        "packets_size_min": 1000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {   "website": "wikipedia.org",
+        "subset": "2024-01-03",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-01-14",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-01-28",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-03-01",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-04-01",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-05-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-06-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-08-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-10-01",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2024-12-01",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "wikipedia.org",
+        "subset": "2025-01-01",
+        "packets_size_min": 1500,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+
+
+
+
+
+
+
+
+
+
+
+    {
+        "website": "youtube.com",
+        "subset": "2024-01-01",
+        "packets_size_min": 3000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 200000,
+        "screenshot_size_max": 0
+    },
+    {    "website": "youtube.com",
+        "subset": "2024-01-03",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-01-05",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-01-07",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-01-14",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-01-21",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-01-28",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-03-01",
+        "packets_size_min": 2000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 100000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-04-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-05-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-06-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-08-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-10-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2024-12-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    },
+    {
+        "website": "youtube.com",
+        "subset": "2025-01-01",
+        "packets_size_min": 10000,
+        "packets_size_max": 0,
+        "screenshot_size_min": 50000,
+        "screenshot_size_max": 0
+    }
+]

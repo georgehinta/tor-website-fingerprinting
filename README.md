@@ -58,7 +58,7 @@ For August 2026, use the archive or direct-download test plan with 30 epochs and
 
 We visited Wayback Machine copies of 15 websites through Tor using a dedicated collection setup. We recorded our own page loads, estimated how many Tor cells each TCP packet carried, and kept the direction of each cell. We checked packet-file and screenshot sizes to flag failed downloads. Some archived pages still loaded only partially.
 
-The first experiment covers snapshots from January 1, 2024 through January 1, 2025. In August 2026 we compared archived and direct visits for eight of those sites. The submission supplied no trace dataset or download link. This repo contains the offline tools, size thresholds, and model weights. The original live collector is omitted because its temporary capture covered every TCP interface on the host.
+The first experiment covers snapshots from January 1, 2024 through January 1, 2025. In August 2026 we compared archived and direct visits for eight of those sites. The submission supplied no trace dataset or download link. This repo contains the collector, the offline tools, size thresholds, and model weights. `collect-url-tor-packets.py` is the team's collector, unchanged from the submission. It is Linux only and runs as root: it starts `tcpdump` on every interface while Chromium loads each page through Tor (SOCKS proxy on 127.0.0.1:9050), so close anything else that uses the network before running it. It also needs `scapy`, the `tor` service and `chromium-browser`, which are not in `requirements.txt`. The smoke test does not use it.
 
 ## Results
 
@@ -85,6 +85,7 @@ The model always chooses from the websites in its training set. We did not measu
 | --- | --- |
 | `cnn.py` | Train or load the CNN, evaluate each subset, and write the plots |
 | `construct-class-directories.py` | Convert raw trace CSVs into one text file per visit, grouped by subset and website |
+| `collect-url-tor-packets.py` | Visit each site through Tor and record the packets and a screenshot (Linux, root) |
 | `remove-failed-traces.py` | Check packet files and screenshots against the size rules and prompt before removing failed visits |
 | `merge-datasets.py` | Move a second batch of visits into an existing raw dataset |
 | `tests-*.json` | Experiment plans specifying the training and test subsets |
